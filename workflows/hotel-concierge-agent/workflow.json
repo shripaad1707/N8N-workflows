@@ -57,17 +57,17 @@
         "operation": "append",
         "documentId": {
           "__rl": true,
-          "value": "1un7FxxdtCVQNW7NTUfjE5k-l_DEgG4MUGRI5NcmPBk0",
+          "value": "YOUR_GOOGLE_SHEET_ID",
           "mode": "list",
           "cachedResultName": "Grand Hotel Info",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1un7FxxdtCVQNW7NTUfjE5k-l_DEgG4MUGRI5NcmPBk0/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1un7FxxdtCVQNW7NTUfjE5k-l_DEgG4MUGRI5NcmPBk0/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=0"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -404,10 +404,10 @@
         "triggerOn": "specificFile",
         "fileToWatch": {
           "__rl": true,
-          "value": "11LtqdyPX9Esdf9bDYFPyRs19OOUfHcFQ",
+          "value": "YOUR_GOOGLE_DOC_ID",
           "mode": "list",
           "cachedResultName": "Grand_Savory_Hotel_Menu.docx",
-          "cachedResultUrl": "https://docs.google.com/document/d/11LtqdyPX9Esdf9bDYFPyRs19OOUfHcFQ/edit?usp=drivesdk&ouid=114065244045757332431&rtpof=true&sd=true"
+          "cachedResultUrl": "https://docs.google.com/document/d/YOUR_GOOGLE_DOC_ID/edit?usp=drivesdk"
         }
       },
       "type": "n8n-nodes-base.googleDriveTrigger",
@@ -516,9 +516,9 @@
               "name": "UNREAD"
             }
           ],
-          "From": "shripaad <billions2817@gmail.com>",
+          "From": "Priya <guest@example.com>",
           "Subject": "Hi, I’m Priya. I would like to place an order for the following items: French Fries Peri-Peri Fries Chicken Nuggets Paneer Pakora Thank you! Please let me know the next steps for the order. Name: Priya Phone Number: 9876543210 Thanks & regards, Priya",
-          "To": "\"buildskill17@gmail.com\" <buildskill17@gmail.com>"
+          "To": "\"hotel@example.com\" <hotel@example.com>"
         },
         "pairedItem": {
           "item": 0
@@ -733,7 +733,7 @@
   "versionId": "423006ef-7310-4ed4-a803-5db5fb3f9894",
   "meta": {
     "templateCredsSetupCompleted": true,
-    "instanceId": "0efff14001a8667d22aaf71db5dda736acdaccf919104620394fbb22626eed68"
+    "instanceId": "YOUR_INSTANCE_ID"
   },
   "id": "NLFd2zmEnibizClY",
   "tags": []

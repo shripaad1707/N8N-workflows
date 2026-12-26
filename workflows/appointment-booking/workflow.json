@@ -23,17 +23,17 @@
         "operation": "append",
         "documentId": {
           "__rl": true,
-          "value": "1AKpRDi_NL5zs1SLvDcjsJ_Kbkl2vUylMRah539_0n5k",
+          "value": "YOUR_GOOGLE_SHEET_ID",
           "mode": "list",
           "cachedResultName": "Appointment A1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1AKpRDi_NL5zs1SLvDcjsJ_Kbkl2vUylMRah539_0n5k/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1AKpRDi_NL5zs1SLvDcjsJ_Kbkl2vUylMRah539_0n5k/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=0"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -260,36 +260,7 @@
       {
         "json": {
           "headers": {
-            "host": "YOUR_N8N_INSTANCE.app.n8n.cloud",
-            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
-            "content-length": "199",
-            "accept": "*/*",
-            "accept-encoding": "gzip, br",
-            "accept-language": "en-US,en;q=0.9",
-            "cdn-loop": "cloudflare; loops=1; subreqs=1",
-            "cf-connecting-ip": "103.41.97.212",
-            "cf-ew-via": "15",
-            "cf-ipcountry": "IN",
-            "cf-ray": "9dac07a7db17557b-HYD",
-            "cf-visitor": "{\"scheme\":\"https\"}",
-            "cf-worker": "n8n.cloud",
-            "content-type": "application/json",
-            "origin": "https://ais-dev-kguqjdvoruoxksurbcsumu-YOUR_PROJECT_ID.asia-east1.run.app",
-            "priority": "u=1, i",
-            "referer": "https://ais-dev-kguqjdvoruoxksurbcsumu-YOUR_PROJECT_ID.asia-east1.run.app/",
-            "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"Google Chrome\";v=\"145\", \"Chromium\";v=\"145\"",
-            "sec-ch-ua-mobile": "?0",
-            "sec-ch-ua-platform": "\"Windows\"",
-            "sec-fetch-dest": "empty",
-            "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site",
-            "x-forwarded-for": "103.41.97.212, 104.22.6.137",
-            "x-forwarded-host": "YOUR_N8N_INSTANCE.app.n8n.cloud",
-            "x-forwarded-port": "443",
-            "x-forwarded-proto": "https",
-            "x-forwarded-server": "traefik-prod-users-gwc-114-8f67bbd4f-shw85",
-            "x-is-trusted": "yes",
-            "x-real-ip": "103.41.97.212"
+            "content-type": "application/json"
           },
           "params": {},
           "query": {},
@@ -398,7 +369,7 @@
   "versionId": "564e069f-d6fd-46ab-8b08-651c086c2b60",
   "meta": {
     "templateCredsSetupCompleted": true,
-    "instanceId": "11f83bbf1a49d0ee8bf77153748862773a633d868be96d188b15185a3c78a196"
+    "instanceId": "YOUR_INSTANCE_ID"
   },
   "id": "bPlFqUsSffeRhEdr",
   "tags": []

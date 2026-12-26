@@ -169,10 +169,10 @@
         },
         "table": {
           "__rl": true,
-          "value": "tbl0lZMhuvtxRLibH",
+          "value": "YOUR_AIRTABLE_TABLE_ID",
           "mode": "list",
           "cachedResultName": "Table 1",
-          "cachedResultUrl": "https://airtable.com/YOUR_AIRTABLE_BASE_ID/tbl0lZMhuvtxRLibH"
+          "cachedResultUrl": "https://airtable.com/YOUR_AIRTABLE_BASE_ID/YOUR_AIRTABLE_TABLE_ID"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -275,10 +275,10 @@
         },
         "table": {
           "__rl": true,
-          "value": "tbl0lZMhuvtxRLibH",
+          "value": "YOUR_AIRTABLE_TABLE_ID",
           "mode": "list",
           "cachedResultName": "Table 1",
-          "cachedResultUrl": "https://airtable.com/YOUR_AIRTABLE_BASE_ID/tbl0lZMhuvtxRLibH"
+          "cachedResultUrl": "https://airtable.com/YOUR_AIRTABLE_BASE_ID/YOUR_AIRTABLE_TABLE_ID"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -431,41 +431,12 @@
       {
         "json": {
           "headers": {
-            "host": "YOUR_N8N_INSTANCE.app.n8n.cloud",
-            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
-            "content-length": "124",
-            "accept": "*/*",
-            "accept-encoding": "gzip, br",
-            "accept-language": "en-US,en;q=0.9",
-            "cdn-loop": "cloudflare; loops=1; subreqs=1",
-            "cf-connecting-ip": "103.41.97.212",
-            "cf-ew-via": "15",
-            "cf-ipcountry": "IN",
-            "cf-ray": "9e05a66ee8f0557b-HYD",
-            "cf-visitor": "{\"scheme\":\"https\"}",
-            "cf-worker": "n8n.cloud",
-            "content-type": "application/json",
-            "origin": "https://ais-dev-tcovv3pkdsatkkvzptulvd-181145412367.asia-east1.run.app",
-            "priority": "u=1, i",
-            "referer": "https://ais-dev-tcovv3pkdsatkkvzptulvd-181145412367.asia-east1.run.app/",
-            "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"",
-            "sec-ch-ua-mobile": "?0",
-            "sec-ch-ua-platform": "\"Windows\"",
-            "sec-fetch-dest": "empty",
-            "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site",
-            "x-forwarded-for": "103.41.97.212, 104.22.6.137",
-            "x-forwarded-host": "YOUR_N8N_INSTANCE.app.n8n.cloud",
-            "x-forwarded-port": "443",
-            "x-forwarded-proto": "https",
-            "x-forwarded-server": "traefik-prod-users-gwc-114-8f67bbd4f-shw85",
-            "x-is-trusted": "yes",
-            "x-real-ip": "103.41.97.212"
+            "content-type": "application/json"
           },
           "params": {},
           "query": {},
           "body": {
-            "name": "shripaad k",
+            "name": "Asha Rao",
             "email": "test@example.com",
             "phone": "0000000000",
             "message": "\"Hey, I'm interested in your service\""
@@ -579,7 +550,7 @@
   "versionId": "36964fe7-046e-4f41-a237-a01e6e02837a",
   "meta": {
     "templateCredsSetupCompleted": true,
-    "instanceId": "11f83bbf1a49d0ee8bf77153748862773a633d868be96d188b15185a3c78a196"
+    "instanceId": "YOUR_INSTANCE_ID"
   },
   "id": "ePBZhXx9WYNK3mOE",
   "tags": []

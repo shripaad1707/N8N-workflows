@@ -420,17 +420,17 @@
         "operation": "appendOrUpdate",
         "documentId": {
           "__rl": true,
-          "value": "1WYzvBc92tZ28MH9t1O0yg3mEIrzfs8Qre8LNeB0DgME",
+          "value": "YOUR_GOOGLE_SHEET_ID",
           "mode": "list",
           "cachedResultName": "Lead qualification(hot)",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1WYzvBc92tZ28MH9t1O0yg3mEIrzfs8Qre8LNeB0DgME/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1WYzvBc92tZ28MH9t1O0yg3mEIrzfs8Qre8LNeB0DgME/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=0"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -527,17 +527,17 @@
         "operation": "appendOrUpdate",
         "documentId": {
           "__rl": true,
-          "value": "1WYzvBc92tZ28MH9t1O0yg3mEIrzfs8Qre8LNeB0DgME",
+          "value": "YOUR_GOOGLE_SHEET_ID",
           "mode": "list",
           "cachedResultName": "Lead qualification(hot)",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1WYzvBc92tZ28MH9t1O0yg3mEIrzfs8Qre8LNeB0DgME/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1WYzvBc92tZ28MH9t1O0yg3mEIrzfs8Qre8LNeB0DgME/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=0"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -634,17 +634,17 @@
         "operation": "appendOrUpdate",
         "documentId": {
           "__rl": true,
-          "value": "1WYzvBc92tZ28MH9t1O0yg3mEIrzfs8Qre8LNeB0DgME",
+          "value": "YOUR_GOOGLE_SHEET_ID",
           "mode": "list",
           "cachedResultName": "Lead qualification(hot)",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1WYzvBc92tZ28MH9t1O0yg3mEIrzfs8Qre8LNeB0DgME/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1WYzvBc92tZ28MH9t1O0yg3mEIrzfs8Qre8LNeB0DgME/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=0"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -764,8 +764,8 @@
               "name": "UNREAD"
             }
           ],
-          "From": "shripaad k <sales@example.com>",
-          "Subject": "“Hey, I’m Arjun Verma. I just stumbled upon your furniture page — nice stuff! I’m not really looking to buy right now, just checking out what styles are trending. You can email me at lead.one@example.com or text me at +91 98123 44367 in case you have a new catalog.”",
+          "From": "Arjun Verma <sales@example.com>",
+          "Subject": "“Hey, I’m Arjun Verma. I just stumbled upon your furniture page — nice stuff! I’m not really looking to buy right now, just checking out what styles are trending. You can email me at lead.one@example.com or text me at +91 90000 00000 in case you have a new catalog.”",
           "To": "sales@example.com"
         }
       }
@@ -969,7 +969,7 @@
   },
   "versionId": "abd9b12f-3ac1-446e-a1eb-4174436b6ba1",
   "meta": {
-    "instanceId": "0efff14001a8667d22aaf71db5dda736acdaccf919104620394fbb22626eed68"
+    "instanceId": "YOUR_INSTANCE_ID"
   },
   "id": "UEoc5f83CJLesJP4",
   "tags": []

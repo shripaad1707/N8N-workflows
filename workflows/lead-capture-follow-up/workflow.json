@@ -60,17 +60,17 @@
         "operation": "appendOrUpdate",
         "documentId": {
           "__rl": true,
-          "value": "19nXQpt_MpzIQuiQBopxxOX6yLB6F9b-hgrdQVLJAHL4",
+          "value": "YOUR_GOOGLE_SHEET_ID",
           "mode": "list",
           "cachedResultName": "Upwork auto 1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/19nXQpt_MpzIQuiQBopxxOX6yLB6F9b-hgrdQVLJAHL4/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/19nXQpt_MpzIQuiQBopxxOX6yLB6F9b-hgrdQVLJAHL4/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=0"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -277,17 +277,17 @@
         "operation": "update",
         "documentId": {
           "__rl": true,
-          "value": "19nXQpt_MpzIQuiQBopxxOX6yLB6F9b-hgrdQVLJAHL4",
+          "value": "YOUR_GOOGLE_SHEET_ID",
           "mode": "list",
           "cachedResultName": "Upwork auto 1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/19nXQpt_MpzIQuiQBopxxOX6yLB6F9b-hgrdQVLJAHL4/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/19nXQpt_MpzIQuiQBopxxOX6yLB6F9b-hgrdQVLJAHL4/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit#gid=0"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -534,7 +534,7 @@
   "versionId": "a4244fdf-8617-417b-9431-bf09deadba95",
   "meta": {
     "templateCredsSetupCompleted": true,
-    "instanceId": "11f83bbf1a49d0ee8bfYOUR_INSTANCE_IDa633d868be96d188b15185a3c78a196"
+    "instanceId": "YOUR_INSTANCE_ID"
   },
   "id": "uW64BgGarB1CGRqv",
   "tags": []
